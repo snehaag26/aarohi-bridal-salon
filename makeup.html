@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bridal Makeup · Aarohi</title>
+<meta name="description" content="Bridal makeup at Aarohi — HD, airbrush and signature looks, applied slowly and beautifully.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>
+.mk{height:600vh;position:relative}
+.mk-in{--dup:#e6bdb4;position:sticky;top:0;height:100vh;overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:0 6vw;background:radial-gradient(50% 60% at 78% 45%,rgba(240,214,208,.9),transparent 70%),radial-gradient(40% 50% at 10% 90%,rgba(233,200,190,.45),transparent 70%),linear-gradient(180deg,#fbf6f0,#f3e8df)}
+.mk-info{position:relative;z-index:5;padding-top:8vh}
+.mk-title{font-family:var(--serif);font-weight:400;font-size:clamp(46px,6.2vw,100px);line-height:.95;margin:18px 0 18px;min-height:2em}
+.mk-title em{color:var(--accent2)}
+.mk-desc{max-width:430px;color:var(--muted);font-size:17px;min-height:5.4em}
+.mk-steps{list-style:none;display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;max-width:520px}
+.mk-steps li{display:flex;align-items:center;gap:10px;padding:7px 16px 7px 8px;border-radius:99px;border:1px solid var(--line);font-size:12px;letter-spacing:.08em;background:rgba(255,255,255,.4);opacity:.55;transition:.5s}
+.mk-steps li b{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-weight:400;font-size:11px;border:1px solid rgba(59,48,43,.3);transition:.5s}
+.mk-steps li.done{opacity:.9}.mk-steps li.done b{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.mk-steps li.on{opacity:1;background:#fff;border-color:rgba(59,48,43,.4);transform:translateY(-2px)}
+.mk-art{position:relative;height:100vh;display:grid;place-items:center}
+.mk-face{position:relative;height:min(84vh,125vw);aspect-ratio:3/4;margin-top:6vh;border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:0 40px 70px -30px rgba(110,70,60,.4);background:#efe6d6}
+.mk-face .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.zw{position:absolute;inset:0;transform-origin:0 0;will-change:transform}
+.mk-face .full,.mk-face .veilp{opacity:0}
+.wand{position:absolute;left:50%;top:50%;width:74px;height:74px;margin:-37px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(255,255,255,.75),rgba(255,235,225,.25) 45%,transparent 70%);mix-blend-mode:soft-light;opacity:0;animation:wand 1.8s ease-in-out infinite}
+@keyframes wand{0%,100%{transform:translate(-18px,-6px) scale(.9)}50%{transform:translate(18px,8px) scale(1.15)}}
+.mk-silk{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;z-index:4}
+.mk-badge{position:absolute;top:18vh;right:4vw;z-index:5;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center}
+.mk-badge i{width:46px;height:1px;background:var(--ink);display:block;transform-origin:left;transform:scaleX(var(--pp,0))}
+#mkSparks{position:absolute;left:50%;top:40%;z-index:6;pointer-events:none}
+.mk-info .lead{opacity:0;transform:translateY(14px);transition:.6s}
+
+/* try a shade */
+.try{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.try-art{position:relative;height:min(78vh,640px);aspect-ratio:3/4;margin-inline:auto;border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:0 40px 70px -30px rgba(110,70,60,.35);--lip:#b5646a;--lid:#d9a58f;--bl:#e8858a}
+.try-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.try-art .ov{position:absolute;mix-blend-mode:color;transition:background .5s;pointer-events:none}
+.try-art .ov.lip{left:43.4%;top:53.7%;width:13.4%;height:4.4%;border-radius:50%;background:var(--lip);opacity:.62;filter:blur(1.5px)}
+.try-art .ov.lid{top:34.5%;width:14%;height:5.2%;border-radius:50%;background:var(--lid);opacity:.55;filter:blur(3px)}
+.try-art .ov.lid.a{left:32.5%;transform:rotate(6deg)}.try-art .ov.lid.b{left:57%;transform:rotate(-6deg)}
+.try-art .ov.bl{top:45%;width:17%;height:13%;border-radius:50%;background:var(--bl);opacity:.4;filter:blur(14px)}
+.try-art .ov.bl.a{left:20%}.try-art .ov.bl.b{left:63%}
+.sw{margin-bottom:26px}
+.sw h4{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);font-weight:400;margin-bottom:12px}
+.chips{display:flex;gap:12px;flex-wrap:wrap}
+.chip{width:46px;height:46px;border-radius:50%;background:var(--c);border:3px solid var(--bg);box-shadow:0 0 0 1px var(--line);transition:transform .4s cubic-bezier(.3,1.6,.4,1),box-shadow .3s}
+.chip:hover{transform:scale(1.14)}
+.chip.on{box-shadow:0 0 0 2px var(--ink);transform:scale(1.08)}
+.chip-name{font-family:var(--serif);font-style:italic;font-size:22px;margin-top:10px;color:var(--accent2);min-height:1.4em}
+
+/* glow slider */
+.glow{background:var(--sand)}
+.glow-grid{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.ba{position:relative;width:min(100%,440px);aspect-ratio:3/4;margin-inline:auto;border-radius:999px 999px 24px 24px;overflow:hidden;background:#efe6d6;--x:50%;touch-action:pan-y;user-select:none}
+.ba>div{position:absolute;inset:0}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 var(--x))}
+.ba .line{position:absolute;top:0;bottom:0;left:var(--x);width:1px;background:var(--ink)}
+.ba .line::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--bg);color:var(--ink);display:grid;place-items:center;font-size:17px;box-shadow:0 6px 24px rgba(59,48,43,.18)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:3}
+.ba .lbl{position:absolute;top:auto;bottom:34px;font-size:10px;letter-spacing:.24em;text-transform:uppercase;background:rgba(247,242,236,.85);padding:6px 12px;border-radius:99px;z-index:2}
+.ba .lbl.l{left:18%}.ba .lbl.r{right:18%}
+.glow-copy h2{margin:18px 0 22px}.glow-copy p{color:var(--muted);font-size:17px;max-width:460px}
+.checks{list-style:none;display:grid;gap:14px;margin:28px 0 34px}
+.checks li{display:flex;gap:14px;align-items:center;font-size:15px}
+.checks li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--accent2)}
+@media(max-width:900px){
+  .mk-in{grid-template-columns:1fr;grid-template-rows:46vh 1fr;padding:0 6vw}
+  .mk-art{order:-1;height:46vh}.mk-face{height:43vh;margin-top:3vh}.mk-info{padding-top:0}.mk-title{min-height:0;font-size:42px;margin:8px 0}.mk-desc{min-height:0;font-size:15px}.mk-badge{display:none}.mk-steps{display:none}
+  .try,.glow-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body class="t-makeup" data-page="makeup">
+<div id="curtain"></div>
+<main id="top">
+<section class="mk" id="mk">
+  <div class="mk-in" id="mkIn" data-pause>
+    <div class="mk-info">
+      <span class="eyebrow">Bridal makeup · applied slowly</span>
+      <h1 class="mk-title" id="mkTitle"></h1>
+      <p class="mk-desc" id="mkDesc"></p>
+      <ol class="mk-steps" id="mkSteps"></ol>
+      <p class="lead" id="mkHint" style="margin-top:26px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);opacity:1;transform:none">Scroll — watch her get ready ↓</p>
+    </div>
+    <div class="mk-art"><div class="mk-face" id="mkFace"><div class="zw" id="mkZ"><img class="ph nv bare" src="img/bride-noveil.jpg" alt="Bare skin, before makeup"><img class="ph nv full" id="mkFull" src="img/bride-noveil.jpg" alt="With bridal makeup"></div><img class="ph veilp" id="mkVeil" src="img/bride-veil.jpg" alt="Finished bridal look with dupatta"><div class="wand" id="mkWand"></div>
+ <svg class="mk-silk" id="mkSilk" viewBox="0 0 300 400" aria-hidden="true"><g id="mkSilkG"><path d="M150 4C72 4 28 58 16 148C6 236 2 330 0 400L66 400C70 336 74 274 70 214C66 150 92 66 150 62C208 66 234 150 230 214C226 274 230 336 234 400L300 400C298 330 294 236 284 148C272 58 228 4 150 4Z" fill="#f6cdd5" fill-opacity=".5" stroke="#d9bd86" stroke-opacity=".8" stroke-width="2"/></g></svg></div><div id="mkSparks"></div></div>
+    <div class="mk-badge"><span id="mkNum">01 / 06</span><i></i></div>
+  </div>
+</section>
+
+<div class="strip"><div data-list="mq"></div></div>
+
+<section class="pad" id="try">
+  <div class="wrap try">
+    <div class="rv"><span class="eyebrow">Try a shade</span><h2 data-split style="margin:18px 0 18px">Play with <em>colour,</em> softly.</h2>
+      <p style="color:var(--muted);font-size:17px;max-width:440px;margin-bottom:34px">Tap a shade and watch her change. At your trial we test real colours against your outfit and your skin undertone.</p>
+      <div class="sw"><h4>Lip</h4><div class="chips" id="swLip"></div></div>
+      <div class="sw"><h4>Eyes</h4><div class="chips" id="swLid"></div></div>
+      <div class="sw"><h4>Blush</h4><div class="chips" id="swBl"></div></div>
+      <div class="chip-name" id="swName">Rose</div>
+      <button class="btn line" id="swRand" style="margin-top:14px">Surprise me ✦</button></div>
+    <div class="try-art rv" style="--d:.15s"><img src="img/bride-veil.jpg" alt="Try shades on the bride"><i class="ov lip"></i><i class="ov lid a"></i><i class="ov lid b"></i><i class="ov bl a"></i><i class="ov bl b"></i></div>
+  </div>
+</section>
+
+<section class="pad glow" id="glowup">
+  <div class="wrap glow-grid">
+    <div class="ba rv" id="ba"><div class="before"><img class="bare" src="img/bride-veil.jpg" alt="Before"></div><div class="after"><img src="img/bride-veil.jpg" alt="After Aarohi"></div><span class="lbl l">Before</span><span class="lbl r">After Aarohi</span><div class="line"></div><input type="range" min="2" max="98" value="50" id="baR" aria-label="Before and after slider"></div>
+    <div class="glow-copy rv"><span class="eyebrow">The glow-up</span><h2 data-split>Same bride. <em>Softer, brighter.</em></h2><p>Drag the line. We never mask who you are — we simply turn up the best of her.</p>
+      <ul class="checks"><li>Skin-prep ritual starting 30 days out</li><li>Shade-matched, undertone-true colour</li><li>Lasts 14+ hours, from pheras to reception</li></ul><a href="#book" class="btn gold">Start my glow-up</a></div>
+  </div>
+</section>
+
+<section class="pad" id="packages"><div class="wrap">
+  <div class="head rv"><span class="eyebrow">Bridal makeup packages</span><h2 data-split>Your face. Your <em>forever</em> photos.</h2><p>Every package begins with a trial, a skin consult and a look designed only for you.</p></div>
+  <div class="packs" data-list="packs"></div></div></section>
+
+<section class="pad"><div class="wrap proc-wrap">
+  <div class="head rv"><span class="eyebrow">How it works</span><h2 data-split>From “yes” to <em>I do.</em></h2><p>A calm, four-step path so the only thing left to decide is which jhumkas.</p></div>
+  <div class="proc" id="proc" data-list="steps"></div></div></section>
+
+<section class="pad" style="padding-top:0"><div class="wrap stats" data-list="stats"></div></section>
+<section class="pad rev" data-pause style="padding-top:0"><div class="rev-track" data-list="reviews"></div></section>
+<div data-mount="book"></div>
+<div data-mount="next"></div>
+</main>
+<script src="js/avatars.js"></script>
+<script src="js/site.js"></script>
+<script>
+renderLists({
+ mq:['HD Base','Airbrush','Eye Design','Lip Colour','Dupatta Draping','Touch-up Kit'],
+ packs:[{t:'Signature HD',s:'Flawless on camera, comfortable all day.',p:'₹18,000',f:['HD base &amp; soft contour','Lashes &amp; eye design','Dupatta draping','Touch-up kit']},
+  {t:'Luxe Airbrush',s:'Weightless skin that glows in every light.',p:'₹32,000',hot:1,f:['Airbrush base, sweat &amp; tear-proof','Custom eye &amp; lip palette','Full bridal trial included','Premium lashes']},
+  {t:'Royal Makeup Day',s:'For the bride and her people.',p:'₹48,000',f:['Bride + 2 family members','Two outfit changes','Artist stays for touch-ups','Pre-wedding skin ritual']}],
+ steps:[['Consult &amp; trial','We meet over chai, study your outfit, skin and moodboard, then try your look on the face.'],['30-day skin prep','A custom facial and home-care plan so your base melts in like it grew there.'],['Pre-wedding glow','Brows, facial and a final tone check a few days before, so nothing is rushed.'],['The big morning','Our artists arrive early, drape the dupatta just so, and send you off camera-ready.']],
+ stats:[[1200,'Brides styled','+'],[9,'Years of artistry'],[4.9,'Average rating','',1],[14,'Makeup longevity','h']],
+ options:['Bridal makeup','Makeup + hair','Makeup + hair + nails','Trial only','Not sure yet'],
+ bookTitle:'Reserve your <em>bridal makeup</em> date.',next:['hair.html','Bridal hair']
+});
+
+/* ---- Pinned makeup application scene ---- */
+const STEPS=[
+ ['Skin, <em>prepared.</em>','We begin with calm: cleanse, hydrate, prime. Nothing heavy, nothing rushed — just skin that is ready.','Prep'],
+ ['A base that <em>breathes.</em>','Shade-matched airbrush foundation, a touch of light on the high points and a soft sculpt beneath.','Base'],
+ ['Eyes that tell <em>a story.</em>','A wash of lid colour, a hand-drawn wing and feather-light lashes — soft but unmistakable.','Eyes'],
+ ['Brows, <em>blush &amp; glow.</em>','Brows brushed into shape, a flush of colour where light would naturally land.','Cheeks'],
+ ['The <em>lip.</em>','A shade chosen against your outfit and the golden hour. Sheer, satin or statement — your call.','Lips'],
+ ['And the <em>finishing touch.</em>','Jewellery placed, dupatta draped just so. Now you can look in the mirror.','Finish']
+];
+$('#mkSteps').innerHTML=STEPS.map((s,i)=>`<li><b>${i+1}</b>${s[2]}</li>`).join('');
+const mkZ=$('#mkZ'),mkFull=$('#mkFull'),mkVeil=$('#mkVeil'),mkSilk=$('#mkSilk'),mkSilkG=$('#mkSilkG'),mkWand=$('#mkWand'),lis=$$('#mkSteps li');let stepNow=-1;
+const BR=[0,.14,.28,.50,.68,.84];
+const ZM=[[.5,.45,1],[.5,.46,1.15],[.5,.38,2.3],[.5,.47,1.7],[.5,.555,2.4],[.5,.5,1]];
+function renderMk(p){
+  const idx=BR.filter(b=>p>=b).length-1,a=ZM[Math.max(0,idx-1)],b=ZM[idx],k=ss(0,.7,(p-BR[idx])/((BR[idx+1]||1)-BR[idx]));
+  zoomTo(mkZ,lerp(a[0],b[0],k),lerp(a[1],b[1],k),lerp(a[2],b[2],k));
+  mkFull.style.opacity=ss(.12,.8,p).toFixed(3);
+  mkWand.style.opacity=(idx>=1&&idx<=4)?.9:0;
+  const t=clamp((p-.86)/.14),g=fall(t);mkSilk.style.opacity=t<=0?0:1-ss(.55,.7,t);
+  mkSilkG.style.transform=t<=0?'translateY(-900px)':`translate(${Math.sin(t*11)*22*(1-t)}px,${-900*(1-g)}px) rotate(${Math.sin(t*16)*5*(1-t)}deg)`;mkSilkG.style.transformOrigin='150px 20px';
+  mkVeil.style.opacity=ss(.93,.99,p);
+  if(idx!==stepNow){stepNow=idx;$('#mkTitle').innerHTML=STEPS[idx][0];$('#mkDesc').textContent=STEPS[idx][1].replace(/<[^>]+>/g,'');
+    $('#mkNum').textContent='0'+(idx+1)+' / 06';lis.forEach((l,i)=>{l.classList.toggle('on',i===idx);l.classList.toggle('done',i<idx)});
+    $('#mkHint').style.opacity=idx===0?1:0;if(idx===5)sparks($('#mkSparks'),26)}
+  $('#mkIn').style.setProperty('--pp',p.toFixed(3));
+}
+Scroll.add($('#mk'),renderMk,.12);
+/* ---- Try a shade ---- */
+const tf=$('.try-art');
+const LIP=[['Rose','#b5646a'],['Berry','#8d3a52'],['Nude','#c58a7c'],['Coral','#d9776a'],['Mauve','#a8687a'],['Classic red','#a8232f']];
+const LID=[['Peach','#d9a58f'],['Champagne','#d8bf8e'],['Bronze','#b88a5a'],['Mauve','#b58aa0'],['Sage','#a9b8a0'],['Smoke','#8a7f86']];
+const BL=[['Rose','#e8858a'],['Peach','#f0a07a'],['Berry','#cf6b86'],['Nude','#dc9a8a']];
+function chips(id,list,prop){const box=$(id);box.innerHTML=list.map((c,i)=>`<button class="chip ${i?'':'on'}" style="--c:${c[1]}" data-i="${i}" aria-label="${c[0]}"></button>`).join('');
+  box.onclick=e=>{const b=e.target.closest('.chip');if(b)pick(box,list,prop,+b.dataset.i)}}
+function pick(box,list,prop,i){$$('.chip',box).forEach((c,j)=>c.classList.toggle('on',j===i));tf.style.setProperty(prop,list[i][1]);$('#swName').textContent=list[i][0]}
+chips('#swLip',LIP,'--lip');chips('#swLid',LID,'--lid');chips('#swBl',BL,'--bl');
+$('#swRand').onclick=()=>{[['#swLip',LIP,'--lip'],['#swLid',LID,'--lid'],['#swBl',BL,'--bl']].forEach(([id,l,p])=>pick($(id),l,p,Math.floor(Math.random()*l.length)));$('#swName').textContent='A little surprise ✦'};
+
+/* ---- Glow-up slider ---- */
+const ba=$('#ba'),baR=$('#baR');baR.oninput=()=>ba.style.setProperty('--x',baR.value+'%');
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(!e.isIntersecting)return;o.disconnect();const t0=performance.now();
+ (function f(now){const k=clamp((now-t0)/2600),v=50+Math.sin(k*Math.PI*2)*(34*(1-k*.3));baR.value=v;ba.style.setProperty('--x',v+'%');if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.6}).observe(ba);
+initCommon();
+</script>
+</body>
+</html>

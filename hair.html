@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bridal Hair · Aarohi</title>
+<meta name="description" content="Bridal hair at Aarohi — waves, buns, braids and floral updos, styled to last.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>
+.hh{position:relative;height:100vh;min-height:680px;overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:0 6vw;background:radial-gradient(50% 60% at 78% 45%,rgba(217,226,210,.95),transparent 70%),linear-gradient(180deg,#f9f6ef,#eef0e6)}
+.strands{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.strands path{fill:none;stroke-linecap:round;stroke-dasharray:.28 .22;animation:flow 14s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-1}}
+.hh-copy{position:relative;z-index:3;padding-top:6vh}
+.hh h1{font-family:var(--serif);font-weight:400;font-size:clamp(52px,7.4vw,124px);line-height:.92;margin:20px 0 22px;letter-spacing:-.01em}
+.hh h1 em{color:var(--accent2)}
+.hh p{max-width:430px;color:var(--muted);font-size:17px}
+.hh .ctas{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.hh-art{position:relative;height:100vh;display:grid;place-items:center}
+.hh-art::before{content:"";position:absolute;left:50%;bottom:0;width:min(60vh,82%);height:min(86vh,100%);transform:translateX(-50%);border-radius:999px 999px 0 0;background:linear-gradient(180deg,rgba(255,255,255,.7),rgba(217,226,210,.5));border:1px solid rgba(59,48,43,.1)}
+.hh-face{position:relative;height:min(84vh,125vw);aspect-ratio:3/4;margin-top:6vh;border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:0 40px 70px -30px rgba(70,90,60,.35)}
+.hh-face .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hh-art::before{display:none}
+.hs-face,.trim-art{--blouse:#c9a094}
+.comb{position:absolute;left:3%;top:34%;width:62px;z-index:4;animation:comb 5s ease-in-out infinite;transform-origin:50% 0}
+@keyframes comb{0%{transform:translateY(0) rotate(-6deg);opacity:0}12%{opacity:1}50%{transform:translateY(46vh) rotate(4deg);opacity:1}62%,100%{transform:translateY(52vh) rotate(4deg);opacity:0}}
+.chipbar{position:absolute;left:6vw;bottom:7vh;display:flex;gap:10px;z-index:4;flex-wrap:wrap}
+.chipbar span{border:1px solid var(--line);background:rgba(255,255,255,.5);border-radius:99px;padding:7px 16px;font-size:12px;letter-spacing:.1em}
+
+/* styles scene */
+.hs-pin{height:520vh;position:relative}
+.hs-in{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:0 6vw;background:radial-gradient(55% 65% at 75% 50%,rgba(217,226,210,.8),transparent 70%),linear-gradient(180deg,#f6f3ec,#ecefe4)}
+.hs-info{position:relative;z-index:5;height:56vh}
+.hsx{position:absolute;inset:0;opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s;display:flex;flex-direction:column;justify-content:center;pointer-events:none}
+.hsx.on{opacity:1;transform:none;pointer-events:auto}
+.hsx .num{font-family:var(--serif);color:var(--gold);letter-spacing:.24em;font-size:18px}
+.hsx h3{font-family:var(--serif);font-weight:400;font-size:clamp(46px,6vw,98px);line-height:.95;margin:10px 0 16px}
+.hsx p{max-width:420px;color:var(--muted);font-size:16px}
+.hsx ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.hsx li{border:1px solid rgba(59,48,43,.22);padding:6px 15px;border-radius:99px;font-size:12px;letter-spacing:.08em;background:rgba(255,255,255,.5)}
+.hs-art{position:relative;height:100vh;display:grid;place-items:center}
+.hs-art::before{content:"";position:absolute;left:50%;bottom:0;width:min(58vh,80%);height:min(84vh,100%);transform:translateX(-50%);border-radius:999px 999px 0 0;background:linear-gradient(180deg,rgba(255,255,255,.7),rgba(217,226,210,.45));border:1px solid rgba(59,48,43,.1)}
+.hs-face{position:relative;height:min(90vh,125vw);aspect-ratio:400/520;margin-top:6vh}
+.hs-tabs{position:absolute;left:6vw;bottom:8vh;display:flex;gap:8px;z-index:5;flex-wrap:wrap}
+.hs-tabs button{padding:9px 18px;border-radius:99px;border:1px solid var(--line);font-size:12px;letter-spacing:.1em;background:rgba(255,255,255,.55);transition:.4s}
+.hs-tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* trim */
+.trim{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.trim-art{position:relative;height:min(76vh,620px);aspect-ratio:400/520;margin-inline:auto;border-radius:999px 999px 24px 24px;background:linear-gradient(180deg,rgba(255,255,255,.8),rgba(217,226,210,.55));border:1px solid var(--line);overflow:hidden;display:grid;place-items:end center}
+.trim-art .pt{width:112%;height:auto;margin-bottom:-4%;filter:none}
+.rng{width:100%;max-width:420px;accent-color:var(--ink);margin:26px 0 10px;height:30px}
+.len-name{font-family:var(--serif);font-size:clamp(40px,5vw,68px);line-height:1;font-style:italic;color:var(--accent2);min-height:1.1em}
+.len-note{color:var(--muted);max-width:420px;min-height:3.2em}
+#scis{transition:transform .08s linear}
+.snip{animation:snip .35s}
+@keyframes snip{50%{transform:scaleX(.7)}}
+
+/* ritual */
+.rit{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.rit article{padding:34px 30px 38px;border-radius:24px;background:rgba(255,255,255,.55);border:1px solid var(--line);text-align:center}
+.rit svg{width:100%;height:190px;margin-bottom:12px}
+.rit h3{font-family:var(--serif);font-weight:500;font-size:36px;line-height:1;margin-bottom:8px}
+.rit p{color:var(--muted);font-size:15px}
+.drop{animation:dropfall 2.8s cubic-bezier(.5,0,1,.6) infinite;animation-delay:var(--d);transform-box:fill-box;transform-origin:center}
+@keyframes dropfall{0%{transform:translateY(-70px);opacity:0}12%{opacity:1}70%{transform:translateY(80px);opacity:1}78%,100%{transform:translateY(86px) scale(1.6,.2);opacity:0}}
+.ripple{animation:rip 2.8s ease-out infinite;animation-delay:var(--d);transform-box:fill-box;transform-origin:center}
+@keyframes rip{0%,70%{transform:scale(.2);opacity:0}76%{opacity:.7}100%{transform:scale(1.6);opacity:0}}
+.oil{animation:oilf 3.4s ease-in infinite}
+@keyframes oilf{0%,18%{transform:translateY(-6px) scale(.6);opacity:0}28%{opacity:1}70%{transform:translateY(74px) scale(1);opacity:1}78%,100%{transform:translateY(78px) scale(1.4,.3);opacity:0}}
+.swirl{animation:swirl 3.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes swirl{0%,70%{opacity:0;transform:scale(.3) rotate(0)}85%{opacity:.8}100%{opacity:0;transform:scale(1.3) rotate(120deg)}}
+.glintbar{animation:gl 3.6s ease-in-out infinite}
+@keyframes gl{0%{transform:translateX(-120px)}60%,100%{transform:translateX(160px)}}
+@media(max-width:900px){
+  .hh{grid-template-columns:1fr;grid-template-rows:auto 1fr;padding-top:90px}.hh-art{height:50vh;order:2}.hh-face{height:48vh;margin-top:0}.hh-copy{padding-top:0}.chipbar{display:none}.comb{display:none}
+  .hs-in{grid-template-columns:1fr;grid-template-rows:46vh 1fr;padding:0 6vw}.hs-art{order:-1;height:46vh}.hs-face{height:44vh;margin-top:9vh}.hs-info{height:auto;min-height:34vh}.hs-tabs{display:none}
+  .trim,.rit{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){.strands path,.comb,.drop,.oil,.glintbar{animation:none}}
+</style>
+</head>
+<body class="t-hair" data-page="hair">
+<div id="curtain"></div>
+<main id="top">
+<section class="hh" data-pause>
+  <svg class="strands" id="strands" viewBox="0 0 1440 800" preserveAspectRatio="none"></svg>
+  <div class="hh-copy">
+    <span class="eyebrow">Bridal hair · Aarohi</span>
+    <h1>Hair, <em>softly</em><br>styled.</h1>
+    <p>Waves that move, buns that stay, braids that photograph beautifully — and flowers placed one by one.</p>
+    <div class="ctas"><a href="#styles" class="btn gold">See the styles</a><a href="#book" class="btn line">Book a hair trial</a></div>
+  </div>
+  <div class="hh-art"><div class="hh-face float" id="heroHair"><img class="ph nv" src="img/bride-noveil.jpg" alt="Sleek, polished bridal hair"></div>
+    <svg class="comb" viewBox="0 0 60 120" aria-hidden="true"><rect x="2" y="2" width="56" height="26" rx="8" fill="#c9a86a"/><g stroke="#8f7448" stroke-width="3" stroke-linecap="round">${''}</g>${Array.from({length:9}).map(()=>'').join('')}</svg></div>
+  <div class="chipbar"><span>Blowouts</span><span>Updos</span><span>Braids</span><span>Hair spa</span></div>
+</section>
+
+<section class="hs-pin" id="styles">
+  <div class="hs-in" id="hsIn" data-pause>
+    <div class="hs-info" id="hsInfo"></div>
+    <div class="hs-art"><div class="hs-face" id="hsFace"></div></div>
+    <div class="hs-tabs" id="hsTabs"></div>
+  </div>
+</section>
+
+<div class="strip"><div data-list="mq"></div></div>
+
+<section class="pad" id="trim">
+  <div class="wrap trim">
+    <div class="rv"><span class="eyebrow">Find your length</span><h2 data-split style="margin:18px 0 18px">Slide to <em>trim.</em></h2>
+      <p style="color:var(--muted);font-size:17px;max-width:440px">Not sure how much to take off? Drag the scissors and see it first. At your consult we map length to your face shape and outfit.</p>
+      <input type="range" class="rng" id="rng" min="0" max="100" value="100" aria-label="Hair length">
+      <div class="len-name" id="lenName">Long</div><p class="len-note" id="lenNote"></p>
+      <a href="#book" class="btn gold" style="margin-top:14px">Book a consult</a></div>
+    <div class="trim-art rv" style="--d:.15s"><div id="trimFace" style="width:100%"></div></div>
+  </div>
+</section>
+
+<section class="pad" style="background:var(--sand)" id="ritual">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow">The hair ritual</span><h2 data-split>Cleanse. Nourish. <em>Shine.</em></h2><p>Great bridal hair starts weeks before the day. Our three-step spa ritual is part of every bridal package.</p></div>
+    <div class="rit">
+      <article class="rv" data-pause><svg viewBox="0 0 200 190"><g fill="#a9c4cf"><path class="drop" style="--d:0s" d="M60 40q10 16 0 24q-10-8 0-24z"/><path class="drop" style="--d:.9s" d="M100 30q10 16 0 24q-10-8 0-24z"/><path class="drop" style="--d:1.8s" d="M140 40q10 16 0 24q-10-8 0-24z"/></g><g fill="none" stroke="#a9c4cf" stroke-width="1.6"><ellipse class="ripple" style="--d:0s" cx="60" cy="150" rx="22" ry="6"/><ellipse class="ripple" style="--d:.9s" cx="100" cy="150" rx="22" ry="6"/><ellipse class="ripple" style="--d:1.8s" cx="140" cy="150" rx="22" ry="6"/></g><path d="M30 150h140" stroke="#3b302b" stroke-opacity=".2"/></svg><h3>Cleanse</h3><p>A gentle scalp detox that clears buildup and calms the skin beneath.</p></article>
+      <article class="rv" style="--d:.12s" data-pause><svg viewBox="0 0 200 190"><rect x="86" y="10" width="28" height="44" rx="8" fill="#c9a86a"/><rect x="92" y="54" width="16" height="22" fill="#e6d3a8"/><path class="oil" d="M100 78q9 14 0 22q-9-8 0-22z" fill="#d9ad5f"/><path d="M60 170q40-34 80 0" stroke="#3b302b" stroke-opacity=".2" fill="none"/><circle class="swirl" cx="100" cy="164" r="22" fill="none" stroke="#d9ad5f" stroke-width="2" stroke-dasharray="6 8"/></svg><h3>Nourish</h3><p>Warm argan and rice-water oils massaged in, then steamed to seal.</p></article>
+      <article class="rv" style="--d:.24s" data-pause><svg viewBox="0 0 200 190"><defs><clipPath id="strand"><path d="M30 120C70 60 130 180 170 100L170 120C130 200 70 80 30 140Z"/></clipPath></defs><path d="M30 120C70 60 130 180 170 100L170 120C130 200 70 80 30 140Z" fill="#3b2a24"/><g clip-path="url(#strand)"><rect class="glintbar" x="30" y="40" width="22" height="160" fill="#fff" opacity=".75" transform="skewX(-20)"/></g></svg><h3>Shine</h3><p>A glossing finish and cool air seal the cuticle for mirror-like light.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="services"><div class="wrap">
+  <div class="head rv"><span class="eyebrow">Hair services</span><h2 data-split>For every <em>occasion.</em></h2></div>
+  <div class="svc" data-list="rows"></div></div></section>
+<section class="pad" id="packages" style="padding-top:0"><div class="wrap"><div class="head rv"><span class="eyebrow">Hair packages</span><h2 data-split>Choose your <em>ritual.</em></h2></div><div class="packs" data-list="packs"></div></div></section>
+<section class="pad" style="padding-top:0"><div class="wrap stats" data-list="stats"></div></section>
+<section class="pad rev" data-pause style="padding-top:0"><div class="rev-track" data-list="reviews"></div></section>
+<div data-mount="book"></div>
+<div data-mount="next"></div>
+</main>
+<script src="js/avatars.js"></script>
+<script src="js/site.js"></script>
+<script>
+renderLists({
+ mq:['Soft Waves','Bridal Updo','Side Braid','Gajra &amp; Flowers','Hair Spa','Keratin'],
+ rows:[['Bridal Updo','Buns, braids and floral styling that stays put.'],['Blowouts &amp; Waves','Glossy, bouncy, camera-ready movement.'],['Hair Spa','Deep nourishing rituals with steam.'],['Colour &amp; Gloss','Soft balayage, tone and gloss treatments.'],['Keratin &amp; Smoothing','Frizz-free, silky hair for months.'],['Haircut &amp; Styling','Trims, layers and face-framing cuts.']],
+ packs:[{t:'Signature Blowout',s:'Fresh, polished, effortless.',p:'₹2,500',f:['Wash &amp; conditioning','Heat-protected blowout','Finishing gloss']},
+  {t:'Bridal Updo',s:'Our most-loved hair ritual.',p:'₹9,500',hot:1,f:['Trial styling included','Bun, braid or waves','Fresh flowers &amp; pins','Dupatta-safe setting']},
+  {t:'Hair Spa Ritual',s:'Cleanse, nourish, shine.',p:'₹4,200',f:['Scalp detox','Steam &amp; argan mask','Gloss finish']}],
+ stats:[[1200,'Brides styled','+'],[9,'Years of artistry'],[4.9,'Average rating','',1],[12,'Hair-hold hours','h']],
+ options:['Bridal hair','Hair + makeup','Hair spa','Blowout','Not sure yet'],
+ bookTitle:'Reserve your <em>bridal hair</em> date.',next:['nails.html','Bridal nails']
+});
+
+/* strands bg */
+(function(){const g=['#a9b8a0','#c3a574','#cdd8c3'];$('#strands').innerHTML=Array.from({length:20},(_,i)=>{const x=i*76-40;return `<path pathLength="1" d="M${x} -20C${x+140} 200 ${x-160} 420 ${x+40} 620S${x+120} 760 ${x-20} 840" stroke="${g[i%3]}" stroke-opacity="${.18+(i%4)*.07}" stroke-width="${1.2+(i%3)*.8}" style="animation-delay:${-i*.7}s;animation-duration:${12+i%5*3}s"/>`}).join('')})();
+/* comb */
+$('.comb').innerHTML='<rect x="2" y="2" width="56" height="24" rx="8" fill="#c9a86a"/>'+Array.from({length:10},(_,i)=>`<rect x="${6+i*5.2}" y="24" width="2.6" height="${70+(i%2)*6}" rx="1.3" fill="#b8975a"/>`).join('');
+
+/* style morph scene */
+const HS=[
+ {t:'Open <em>waves</em>',p:'Soft, movable waves left loose — romantic, easy and made for the first look.',tags:['Heat-set waves','Shine finish','Side-swept']},
+ {t:'Soft <em>bun</em>',p:'A sleek, low-effort bun with a polished crown — timeless under a dupatta.',tags:['Sleek crown','Secure pins','Dupatta-ready']},
+ {t:'Side <em>braid</em>',p:'A loose braid over the shoulder, built from the nape — graceful and secure.',tags:['Textured braid','Gold tie','Comfort fit']},
+ {t:'Floral <em>updo</em>',p:'A full bun finished with jasmine and marigold, placed flower by flower.',tags:['Fresh jasmine','Marigold accents','All-night hold']}
+];
+$('#hsFace').innerHTML=hairBack('hs',{style:0});const hsF=$('#hsFace .pt');
+$('#hsInfo').innerHTML=HS.map((h,i)=>`<div class="hsx ${i?'':'on'}"><span class="num">STYLE 0${i+1}</span><h3>${h.t}</h3><p>${h.p}</p><ul>${h.tags.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+$('#hsTabs').innerHTML=HS.map((h,i)=>`<button class="${i?'':'on'}" data-i="${i}">${h.t.replace(/<[^>]+>/g,'')}</button>`).join('');
+let hsNow=-1;
+function renderHS(p){const i=Math.min(3,Math.floor(p*4));if(i===hsNow)return;hsNow=i;
+  hsF.setAttribute('data-s','');void hsF.getBoundingClientRect();hsF.setAttribute('data-s',i);
+  $$('.hsx').forEach((e,j)=>e.classList.toggle('on',j===i));$$('#hsTabs button').forEach((b,j)=>b.classList.toggle('on',j===i))}
+Scroll.add($('#styles'),renderHS,.25);
+$('#hsTabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;const el=$('#styles');scrollTo({top:el.offsetTop+(+b.dataset.i+.5)/4*(el.offsetHeight-innerHeight),behavior:'smooth'})};
+if(matchMedia('(pointer:fine)').matches)addEventListener('pointermove',e=>{[hsF].forEach(s=>{s.style.setProperty('--px',((e.clientX/innerWidth-.5)*5).toFixed(2)+'px');s.style.setProperty('--py',((e.clientY/innerHeight-.5)*3).toFixed(2)+'px')})},{passive:true});
+
+/* trim slider */
+$('#trimFace').innerHTML=hairBack('tr',{style:0});const tr=$('#trimFace .pt'),clip=$('.hclip',tr);
+tr.insertAdjacentHTML('beforeend','<g id="scis"><line x1="40" x2="360" y1="0" y2="0" stroke="#3b302b" stroke-opacity=".35" stroke-dasharray="4 7"/><g transform="translate(58 0)"><g id="blades"><path d="M-16 -9L16 9M-16 9L16 -9" stroke="#3b302b" stroke-width="3" stroke-linecap="round"/></g><circle cx="-20" cy="-11" r="6.5" fill="#fff" stroke="#c9a86a" stroke-width="2.4"/><circle cx="-20" cy="11" r="6.5" fill="#fff" stroke="#c9a86a" stroke-width="2.4"/></g></g>');
+const LN=[[0,'Bob','Chin-to-collar length. Light, modern, easy to style under a dupatta.'],[34,'Shoulder','The all-rounder. Works for waves, a low bun or a half-up style.'],[68,'Mid-back','Room for braids and big updos while keeping that flowing finish.'],[100,'Long','Maximum drama. Perfect for floral braids and show-stopping waves.']];
+function setLen(v){const y=360+v/100*160;clip.setAttribute('height',y);$('#scis').setAttribute('transform',`translate(0 ${y})`);
+  const l=[...LN].reverse().find(x=>v>=x[0]-10)||LN[0];$('#lenName').textContent=l[1];$('#lenNote').textContent=l[2];const b=$('#blades');b.classList.remove('snip');void b.getBoundingClientRect();b.classList.add('snip')}
+$('#rng').oninput=e=>setLen(+e.target.value);setLen(100);
+initCommon();
+</script>
+</body>
+</html>

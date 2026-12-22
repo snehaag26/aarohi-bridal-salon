@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aarohi · Salon &amp; Bridal Studio</title>
+<meta name="description" content="Aarohi Salon & Bridal Studio — calm, considered bridal makeup, hair and nails.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23ead5cc'/%3E%3Cpath d='M32 14c10 8 10 28 0 36-10-8-10-28 0-36z' fill='none' stroke='%23b59a63' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>
+.hero{height:440vh;position:relative}
+.hero-sticky{position:sticky;top:0;height:100vh;overflow:hidden;background:var(--bg);--glow:.2;--fill:0%;--z:1}
+.bg-glow{position:absolute;inset:0;background:radial-gradient(45% 50% at 22% 30%,rgba(233,200,190,calc(.35 + .4*var(--glow))),transparent 70%),radial-gradient(40% 45% at 82% 70%,rgba(190,205,180,calc(.3 + .4*var(--glow))),transparent 70%),linear-gradient(180deg,#f9f5ef,#f1e7de)}
+.mandala{position:absolute;left:50%;top:46%;width:min(125vh,140vw);aspect-ratio:1;margin:calc(min(125vh,140vw)/-2) 0 0 calc(min(125vh,140vw)/-2);opacity:.35;animation:spin 160s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bigword{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);z-index:1;font-family:var(--serif);font-weight:400;font-size:clamp(130px,27vw,430px);line-height:.8;letter-spacing:-.02em;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(59,48,43,.2);background:linear-gradient(90deg,rgba(226,190,180,.7) var(--fill),transparent var(--fill));-webkit-background-clip:text;background-clip:text;user-select:none}
+.bride-photo{position:absolute;left:50%;bottom:4vh;height:min(82vh,118vw);aspect-ratio:3/4;z-index:3;transform:translateX(-50%) translate(calc(var(--mx,0)*10px),calc(var(--my,0)*6px)) scale(var(--z,1));transform-origin:50% 100%;will-change:transform}
+.frame{position:absolute;inset:0;border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:0 40px 70px -30px rgba(110,70,60,.4);background:#efe6d6}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.veilph{opacity:0}
+.silk{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;opacity:0}
+#silkG{transform-origin:150px 20px}
+.look-frame{position:absolute;left:50%;top:50%;height:min(78vh,118vw);aspect-ratio:3/4;transform:translate(-50%,-50%);border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:0 40px 70px -30px rgba(110,70,60,.4);background:#efe6d6}
+.zi{transform-origin:0 0;will-change:transform;width:100%;height:100%}
+.pal{position:absolute;left:50%;bottom:5vh;transform:translateX(-50%);display:flex;gap:10px;z-index:3;background:rgba(255,255,255,.7);padding:9px 14px;border-radius:99px;backdrop-filter:blur(8px)}
+.pal i{width:22px;height:22px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px #fff,0 0 0 3px rgba(59,48,43,.15)}
+.petals{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.petals span{position:absolute;top:-8vh;border-radius:80% 0 80% 0;background:linear-gradient(135deg,#f3d9d3,#dfa9a2);opacity:.7;animation:fall linear infinite}
+.petals span:nth-child(3n){background:linear-gradient(135deg,#d6dfcf,#a9b8a0)}
+@keyframes fall{0%{transform:translate3d(0,0,0) rotate(0)}100%{transform:translate3d(var(--dx),115vh,0) rotate(540deg)}}
+.hero-copy{position:absolute;z-index:6;left:6vw;bottom:10vh;width:min(520px,40vw);height:300px}
+.copy{position:absolute;left:0;bottom:0;width:100%;opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s;pointer-events:none}
+.hero-sticky[data-stage="0"] .c0,.hero-sticky[data-stage="1"] .c1,.hero-sticky[data-stage="2"] .c2{opacity:1;transform:none;pointer-events:auto}
+.copy h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,5.8vw,94px);line-height:.95;margin:16px 0 20px;letter-spacing:-.01em}
+.copy h1 em{color:#a27c6f;padding-right:.08em}
+.copy p{font-size:clamp(15px,1.2vw,17px);color:var(--muted);max-width:420px}
+.copy .ctas{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.hero-badge{position:absolute;z-index:5;right:5vw;top:19vh;width:clamp(100px,11vw,150px);aspect-ratio:1}
+.hero-badge svg{width:100%;height:100%;animation:spin 30s linear infinite}
+.hero-badge b{position:absolute;inset:0;display:grid;place-items:center;font-size:26px;color:var(--gold);font-weight:300}
+.hero-side{position:absolute;z-index:5;right:5vw;bottom:10vh;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);display:grid;gap:10px;justify-items:end;transition:opacity .5s}
+.hero-side .dot{width:1px;height:64px;background:linear-gradient(var(--ink),transparent);animation:drip 2.4s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.hero-sticky[data-p="1"] .hero-side{opacity:0}
+#sparks{position:absolute;left:50%;top:30%;z-index:7;pointer-events:none}
+
+/* portals */
+.portals{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.portal{position:relative;display:block;border-radius:220px 220px 26px 26px;overflow:hidden;aspect-ratio:3/4.3;padding:0 0 34px;background:var(--pb);border:1px solid var(--line);transition:transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .6s}
+.portal:hover{transform:translateY(-12px);box-shadow:0 40px 60px -30px rgba(59,48,43,.35)}
+.portal svg{position:absolute;inset:6% 8% 30%;width:84%;height:64%;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.portal:hover svg{transform:scale(1.07)}
+.portal .lab{position:absolute;left:30px;right:30px;bottom:30px;display:flex;justify-content:space-between;align-items:end}
+.portal h3{font-family:var(--serif);font-weight:400;font-size:clamp(38px,4vw,58px);line-height:1}
+.portal small{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.portal .go{width:50px;height:50px;border-radius:50%;border:1px solid rgba(59,48,43,.3);display:grid;place-items:center;transition:.4s;flex:none}
+.portal:hover .go{background:var(--ink);color:var(--bg);transform:rotate(-45deg)}
+.p1{--pb:linear-gradient(180deg,#f6e4de,#edd2ca)}.p2{--pb:linear-gradient(180deg,#e6ece0,#d3ddc9)}.p3{--pb:linear-gradient(180deg,#ece7f4,#ddd3ec)}
+.draw{stroke-dasharray:1;animation:draw 6s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:1}45%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+.fillin{animation:fillin 6s ease-in-out infinite}
+@keyframes fillin{0%,35%{opacity:0}60%,85%{opacity:.95}100%{opacity:0}}
+.flow{stroke-dasharray:.3 .2;animation:flow 6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-1}}
+.polishcyc{fill:#e8b9b0;animation:cyc 9s infinite both;animation-delay:calc(var(--i)*.25s)}
+@keyframes cyc{0%,100%{fill:#e8b9b0}25%{fill:#c9b8d6}50%{fill:#a9b8a0}75%{fill:#e9d3a2}}
+
+/* looks */
+.looks{height:380vh;position:relative}
+.looks-sticky{position:sticky;top:0;height:100vh;overflow:hidden;background:radial-gradient(60% 70% at 70% 50%,rgba(255,255,255,.6),transparent 70%),var(--lbg);transition:--lbg 1s,--dup 1s,--outfit 1s,--blouse 1s,--lip 1s,--lid 1s;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding-inline:6vw}
+.looks .tag{position:absolute;top:13vh;left:6vw}
+.look-info{position:relative;z-index:3;height:46vh}
+.li{position:absolute;inset:0;opacity:0;transform:translateY(36px);transition:opacity .7s,transform .7s;display:flex;flex-direction:column;justify-content:center;pointer-events:none}
+.li.on{opacity:1;transform:none;pointer-events:auto}
+.li .num{font-family:var(--serif);font-size:18px;color:var(--gold);letter-spacing:.24em}
+.li h3{font-family:var(--serif);font-weight:400;font-size:clamp(46px,6vw,98px);line-height:.95;margin:10px 0 16px}
+.li p{max-width:420px;color:var(--muted);font-size:16px}
+.li ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+.li li{border:1px solid rgba(59,48,43,.25);padding:6px 15px;border-radius:99px;font-size:12px;letter-spacing:.08em;background:rgba(255,255,255,.4)}
+.look-art{position:relative;height:100vh}
+.dots{position:absolute;left:6vw;bottom:10vh;display:flex;gap:10px;z-index:4}
+.dots i{width:28px;height:2px;border-radius:2px;background:rgba(59,48,43,.2);transition:.5s}
+.dots i.on{background:var(--ink);width:60px}
+
+@media(max-width:900px){
+  .hero-copy{left:6vw;right:6vw;width:auto;bottom:5vh}
+  .hero-badge,.hero-side{display:none}
+  .hero-sticky::after{content:"";position:absolute;inset:auto 0 0 0;height:50vh;background:linear-gradient(rgba(247,242,236,0),rgba(247,242,236,.95) 55%);z-index:4;pointer-events:none}
+  .bride-photo{height:52vh;bottom:30vh}.bigword{top:32%}
+  .portals{grid-template-columns:1fr}.portal{aspect-ratio:4/4.4}
+  .looks-sticky{grid-template-columns:1fr;grid-template-rows:1fr 1fr;padding-inline:6vw}
+  .look-art{order:-1;height:44vh}.look-frame{height:42vh}.pal{display:none}
+  .look-info{height:auto;min-height:36vh}.looks .tag{top:11vh}
+}
+@media(prefers-reduced-motion:reduce){.mandala,.petals span,.hero-badge svg,.draw,.flow,.polishcyc{animation:none}}
+</style>
+</head>
+<body class="t-home" data-page="home">
+<div id="curtain"></div>
+<main id="top">
+<section class="hero" id="hero">
+  <div class="hero-sticky" id="stage" data-stage="0" data-pause>
+    <div class="bg-glow"></div>
+    <svg class="mandala" id="mandala" viewBox="-200 -200 400 400"></svg>
+    <div class="bigword">BRIDAL</div>
+    <div class="petals" id="petals"></div>
+    <div class="bride-photo" id="heroBrideWrap"><div class="float" style="width:100%;height:100%;position:relative">
+      <div class="frame"><img class="ph nv" src="img/bride-noveil.jpg" alt="Bride with sleek hair and a pearl choker"><img class="ph veilph" id="veilImg" src="img/bride-veil.jpg" alt="The same bride wearing a blush dupatta"></div>
+      <svg class="silk" id="silk" viewBox="0 0 300 400" aria-hidden="true"><defs><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#f1b9c4"/><stop offset=".45" stop-color="#fbdde2"/><stop offset="1" stop-color="#e8a5b3"/></linearGradient><filter id="sh"><feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#8a4a55" flood-opacity=".25"/></filter></defs>
+      <g id="silkG" filter="url(#sh)"><path d="M150 4C72 4 28 58 16 148C6 236 2 330 0 400L66 400C70 336 74 274 70 214C66 150 92 66 150 62C208 66 234 150 230 214C226 274 230 336 234 400L300 400C298 330 294 236 284 148C272 58 228 4 150 4Z" fill="url(#sg)" fill-opacity=".5" stroke="#d9bd86" stroke-opacity=".8" stroke-width="2"/>
+      <path d="M40 120C32 220 20 320 14 400M260 120C268 220 280 320 286 400M70 80C56 160 44 260 38 360M230 80C244 160 256 260 262 360" stroke="#fff" stroke-opacity=".5" stroke-width="1.5" fill="none"/></g></svg>
+    </div></div>
+    <div id="sparks"></div>
+    <div class="hero-copy">
+      <div class="copy c0"><span class="eyebrow">Aarohi · Salon &amp; Bridal Studio</span><h1>Every bride<br>has a <em>quiet moment.</em></h1><p>Meet our bride. Calm, ready — and something soft is about to land. Scroll to begin.</p></div>
+      <div class="copy c1"><span class="eyebrow">Wait for it</span><h1>Oh —<br>what's <em>falling?</em></h1><p>Look up. A little silk, a little drama, all of it graceful.</p></div>
+      <div class="copy c2"><span class="eyebrow">Bridal makeup, hair &amp; nails</span><h1>And now,<br>she's <em>the bride.</em></h1><p>Soft, luminous bridal beauty — makeup, hair and nails — designed to feel like you, only calmer and brighter.</p>
+        <div class="ctas"><a href="#book" class="btn gold">Book bridal trial</a><a href="makeup.html" class="btn line">Explore bridal makeup</a></div></div>
+    </div>
+    <div class="hero-badge"><svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text font-size="14" letter-spacing="5" fill="#3b302b" fill-opacity=".7" font-family="Outfit"><textPath href="#circ">BRIDAL MAKEUP · HAIR · NAILS · GLOW · </textPath></text></svg><b>❦</b></div>
+    <div class="hero-side"><span>Scroll</span><div class="dot"></div></div>
+  </div>
+</section>
+
+<div class="strip"><div data-list="mq"></div></div>
+
+<section class="pad" id="worlds">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow">Three little worlds</span><h2 data-split>Everything a bride <em>needs,</em> in one calm place.</h2><p>Each service has its own space, its own rituals and its own artists. Step inside.</p></div>
+    <div class="portals">
+      <a href="makeup.html" class="portal p1 rv" data-pause>
+        <svg viewBox="0 0 240 300"><path class="draw" pathLength="1" d="M30 100Q65 62 110 92Q95 112 30 100Z" fill="none" stroke="#3b302b" stroke-width="3" stroke-linecap="round"/><path class="draw" pathLength="1" d="M130 92Q175 62 210 100Q145 112 130 92Z" fill="none" stroke="#3b302b" stroke-width="3" stroke-linecap="round"/>
+          <path class="draw" pathLength="1" d="M50 190Q85 160 120 175Q155 160 190 190Q155 240 120 244Q85 240 50 190Z" fill="none" stroke="#b5646a" stroke-width="2.4"/><path class="fillin" d="M50 190Q85 160 120 175Q155 160 190 190Q155 240 120 244Q85 240 50 190Z" fill="#c9737a"/>
+          <path class="fillin" d="M95 196Q120 188 145 196" stroke="#fff" stroke-opacity=".6" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+        <div class="lab"><div><h3>Makeup</h3><small>Bridal · HD · Airbrush</small></div><span class="go">→</span></div></a>
+      <a href="hair.html" class="portal p2 rv" style="--d:.12s" data-pause>
+        <svg viewBox="0 0 240 300"><g fill="none" stroke="#6f8566" stroke-width="3" stroke-linecap="round"><path class="flow" pathLength="1" d="M40 20C70 90 10 160 40 230S60 280 40 300"/><path class="flow" style="animation-delay:-1s" pathLength="1" d="M70 10C100 80 40 160 70 230S90 280 70 300"/><path class="flow" style="animation-delay:-2s" pathLength="1" d="M100 10C130 80 70 160 100 230S120 280 100 300"/><path class="flow" style="animation-delay:-3s" pathLength="1" d="M130 10C160 80 100 160 130 230S150 280 130 300"/><path class="flow" style="animation-delay:-4s" pathLength="1" d="M160 10C190 80 130 160 160 230S180 280 160 300"/><path class="flow" style="animation-delay:-5s" pathLength="1" d="M190 20C220 90 160 160 190 230S210 280 190 300"/></g></svg>
+        <div class="lab"><div><h3>Hair</h3><small>Updos · Braids · Spa</small></div><span class="go">→</span></div></a>
+      <a href="nails.html" class="portal p3 rv" style="--d:.24s" data-pause>
+        <svg viewBox="0 0 240 300" id="portalNails"></svg>
+        <div class="lab"><div><h3>Nails</h3><small>Gel · Art · Bridal sets</small></div><span class="go">→</span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="looks" id="looks">
+  <div class="looks-sticky" id="lookStage">
+    <span class="eyebrow tag">The bridal edit</span>
+    <div class="look-info" id="lookInfo"></div>
+    <div class="look-art"><div class="look-frame" id="lookFrame"><img class="ph zi" id="lookImg" src="img/bride-veil.jpg" alt="Bridal makeup close-up"></div><div class="pal" id="pal"></div></div>
+    <div class="dots" id="lookDots"></div>
+  </div>
+</section>
+
+<section class="pad" id="packages">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow">Bridal packages</span><h2 data-split>Your day, <em>beautifully</em> handled.</h2><p>Makeup, hair and nails — together or one by one. Every package begins with a trial.</p></div>
+    <div class="packs" data-list="packs"></div>
+  </div>
+</section>
+
+<section class="pad" style="padding-top:0"><div class="wrap stats" data-list="stats"></div></section>
+<section class="pad rev" id="rev" data-pause style="padding-top:0"><div class="rev-track" data-list="reviews"></div></section>
+<div data-mount="book"></div>
+</main>
+<script src="js/avatars.js"></script>
+<script src="js/site.js"></script>
+<script>
+const DATA={
+ mq:['Bridal Makeup','Hair &amp; Dupatta Draping','Bridal Nails','Mehendi','Skin Rituals','Airbrush'],
+ packs:[{t:'Signature HD',s:'Flawless on camera, comfortable all day.',p:'₹18,000',f:['HD base &amp; soft contour','Lashes &amp; eye design','Hairstyling &amp; dupatta draping','Touch-up kit']},
+  {t:'Luxe Airbrush',s:'Weightless skin that glows in every light.',p:'₹32,000',hot:1,f:['Airbrush base, sweat &amp; tear-proof','Custom eye &amp; lip palette','Premium hair &amp; jewellery set','Full bridal trial included']},
+  {t:'Royal Experience',s:'The whole wedding week, handled.',p:'₹58,000',f:['Makeup, hair &amp; bridal nails','Pre-wedding skin ritual (x4)','Bride + 2 family members','Artist stays for touch-ups']}],
+ stats:[[1200,'Brides styled','+'],[9,'Years of artistry'],[4.9,'Average rating','',1],[14,'Makeup longevity','h']],
+ options:['Bridal makeup','Bridal hair','Bridal nails','Full bridal package','Not sure yet']
+};
+renderLists(DATA);
+$('#portalNails').innerHTML=[0,1,2,3,4].map(i=>{const t=[130,90,70,90,120][i],x=14+i*44;return `<rect x="${x}" y="${t}" width="36" height="${300-t}" rx="18" fill="#f1cdb4"/><path class="polishcyc" style="--i:${i}" d="M${x+6} ${t+30}Q${x+6} ${t+4} ${x+18} ${t+4}Q${x+30} ${t+4} ${x+30} ${t+30}Z"/>`}).join('');
+
+const LOOKS=[
+ {n:'01',t:'Blush & Pearl',p:'Soft, dewy and quietly luminous. A sheer rose lip and skin that looks like skin, only better.',tags:['Glass skin','Peach lids','Feathered brows','Rosy gloss'],f:[.5,.5,1],lbg:'#f0e4db',pal:['#f6dcd2','#e9b3a6','#d98f8a','#fff3ec']},
+ {n:'02',t:'Peach & Liner',p:'Warm peach lids with a fine hand-drawn wing. Soft, awake and made for close-ups.',tags:['Peach wash','Fine wing','Natural lash','Brow brush'],f:[.5,.37,2.6],lbg:'#f3e3d6',pal:['#f3c9b0','#e6a98a','#bf7a5a','#3a2823']},
+ {n:'03',t:'Gold & Pearl',p:'Maang tikka, pearl choker and a satin nude lip. Heirloom details, quietly placed.',tags:['Gold tikka','Pearl choker','Satin nude lip','Zari dupatta'],f:[.5,.2,2.6],lbg:'#efe6d4',pal:['#e6d3a8','#c9a86a','#f7f0e3','#d8a89a']}
+];
+$('#lookInfo').innerHTML=LOOKS.map((l,i)=>`<div class="li ${i?'':'on'}"><span class="num">LOOK ${l.n}</span><h3>${l.t}</h3><p>${l.p}</p><ul>${l.tags.map(x=>`<li>${x}</li>`).join('')}</ul><a href="makeup.html" class="btn line">See the makeup story</a></div>`).join('');
+$('#lookDots').innerHTML=LOOKS.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('');
+(function(){let s='';for(let r of [190,150,110])s+=`<circle r="${r}" fill="none" stroke="#3b302b" stroke-opacity=".18" stroke-width=".6" stroke-dasharray="${r===150?'2 7':'none'}"/>`;
+ for(let i=0;i<16;i++)s+=`<g transform="rotate(${i*22.5})"><path d="M0 -110Q16 -150 0 -190Q-16 -150 0 -110Z" fill="none" stroke="#b59a63" stroke-opacity=".7" stroke-width=".8"/></g>`;
+ $('#mandala').innerHTML=s;
+ const c=$('#petals');for(let i=0;i<14;i++){const e=document.createElement('span'),sz=8+Math.random()*12;e.style.cssText=`left:${Math.random()*100}%;width:${sz}px;height:${sz*1.25}px;animation-duration:${12+Math.random()*10}s;animation-delay:${-Math.random()*20}s;--dx:${(Math.random()-.5)*24}vw`;c.appendChild(e)}})();
+
+/* hero scroll scene */
+const stage=$('#stage'),silk=$('#silkG'),silkSvg=$('#silk'),veilImg=$('#veilImg');let stageNow=0;
+function renderHero(p){
+  const t=clamp((p-.1)/.38),g=fall(t),sw=1-t;
+  const y=-900*(1-g),x=Math.sin(t*11)*26*sw,r=Math.sin(t*16)*6*sw,sy=t<.75?1+.12*Math.sin(t/.75*Math.PI):1-.04*Math.sin((t-.75)/.25*Math.PI);
+  silk.style.transform=`translate(${x}px,${y}px) rotate(${r}deg) scale(1,${sy})`;
+  silkSvg.style.opacity=t<=0?0:1-ss(.5,.6,p);
+  veilImg.style.opacity=ss(.48,.58,p);
+  const st=p<.1?0:p<.56?1:2;if(st!==stageNow){stage.dataset.stage=st;if(st===2&&stageNow===1)sparks($('#sparks'));stageNow=st}
+  stage.style.setProperty('--fill',(ss(.08,.9,p)*100).toFixed(1)+'%');stage.style.setProperty('--glow',(.2+.8*ss(.35,.75,p)).toFixed(3));
+  stage.style.setProperty('--z',(1+.04*ss(.6,1,p)).toFixed(3));stage.dataset.p=p>.04?1:0;
+}
+const lookStage=$('#lookStage'),lookImg=$('#lookImg');let lookNow=-1;
+function renderLook(p){
+  const n=LOOKS.length,u=p*n,i=Math.min(n-1,Math.floor(u)),f=LOOKS[i].f,pf=LOOKS[Math.max(0,i-1)].f,k=ss(0,.4,u-i);
+  zoomTo(lookImg,lerp(pf[0],f[0],k),lerp(pf[1],f[1],k),lerp(pf[2],f[2],k));
+  if(i!==lookNow){lookNow=i;lookStage.style.setProperty('--lbg',LOOKS[i].lbg);$$('.li').forEach((e,j)=>e.classList.toggle('on',j===i));$$('#lookDots i').forEach((e,j)=>e.classList.toggle('on',j===i));
+    $('#pal').innerHTML=LOOKS[i].pal.map(c=>`<i style="--c:${c}"></i>`).join('')}
+}
+Scroll.add($('#hero'),renderHero,.13);Scroll.add($('#looks'),renderLook,.2);
+if(matchMedia('(pointer:fine)').matches)addEventListener('pointermove',e=>{const hw=$('#heroBrideWrap');hw.style.setProperty('--mx',((e.clientX/innerWidth-.5)*2).toFixed(3));hw.style.setProperty('--my',((e.clientY/innerHeight-.5)*2).toFixed(3))},{passive:true});
+addEventListener('resize',()=>renderLook(Scroll.items[1].cur));
+initCommon();
+</script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact · Aarohi Salon &amp; Bridal Studio</title>
+<meta name="description" content="Book a bridal trial or say hello. Aarohi makeup, hair and nails.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Outfit:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>
+.t-contact{--accent:#ead5cc;--accent2:#a27c6f}
+.ct{position:relative;min-height:100vh;padding:150px 6vw 70px;display:grid;grid-template-columns:1.05fr .95fr;gap:5vw;align-items:center;overflow:hidden;background:radial-gradient(50% 60% at 80% 40%,rgba(240,214,208,.9),transparent 70%),radial-gradient(40% 50% at 5% 95%,rgba(205,216,195,.6),transparent 70%),linear-gradient(180deg,#fbf6f0,#f3e8df)}
+.ct h1{font-family:var(--serif);font-weight:400;font-size:clamp(56px,8.4vw,136px);line-height:.9;letter-spacing:-.015em;margin:20px 0 22px}
+.ct h1 em{color:var(--accent2);display:inline-block}
+.ct .lead{max-width:440px;color:var(--muted);font-size:17px}
+.chan{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px;max-width:520px}
+.chan a{position:relative;display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:22px;background:rgba(255,255,255,.55);border:1px solid var(--line);backdrop-filter:blur(8px);overflow:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s,background .4s}
+.chan a::before{content:"";position:absolute;inset:0;background:var(--c);opacity:0;transition:opacity .4s}
+.chan a:hover{transform:translateY(-5px);box-shadow:0 22px 34px -20px rgba(59,48,43,.4)}.chan a:hover::before{opacity:.35}
+.chan i{position:relative;flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--c);font-style:normal;font-size:17px}
+.chan span{position:relative;display:block;line-height:1.25}
+.chan b{display:block;font-weight:400;font-size:14px}.chan small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.ct-art{position:relative;height:min(78vh,720px);display:grid;place-items:center}
+.ct-photo{position:relative;height:100%;aspect-ratio:3/4;border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:0 40px 70px -30px rgba(110,70,60,.45)}
+.ct-photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:kb 16s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.12) translateY(-1.5%)}}
+.ring{position:absolute;inset:-4%;border-radius:999px 999px 40px 40px;border:1px dashed rgba(181,154,99,.7);animation:pulse 5s ease-in-out infinite;pointer-events:none}
+@keyframes pulse{50%{transform:scale(1.025);opacity:.5}}
+.gchip{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;padding:11px 16px;border-radius:99px;background:rgba(255,255,255,.78);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.9);box-shadow:0 18px 30px -18px rgba(59,48,43,.5);font-size:13px;animation:bob 6s ease-in-out infinite}
+.gchip i{width:9px;height:9px;border-radius:50%;background:#7fae7a;box-shadow:0 0 0 0 rgba(127,174,122,.6);animation:ping 2s infinite}
+@keyframes ping{to{box-shadow:0 0 0 12px rgba(127,174,122,0)}}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.gchip.a{left:-6%;top:16%}.gchip.b{right:-5%;top:48%;animation-delay:-2s}.gchip.c{left:2%;bottom:9%;animation-delay:-4s}
+.gchip.b i{background:var(--gold);animation:none}.gchip.c i{background:var(--accent2);animation:none}
+/* wizard */
+.wz{background:var(--sand)}
+.wz-card{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:.8fr 1.2fr;border-radius:36px;overflow:hidden;background:var(--bg);box-shadow:0 50px 80px -50px rgba(59,48,43,.45);border:1px solid var(--line)}
+.wz-side{position:relative;padding:48px 40px;background:linear-gradient(160deg,#3b302b,#54423b);color:var(--bg);display:flex;flex-direction:column;justify-content:space-between;gap:30px;overflow:hidden}
+.wz-side::after{content:"";position:absolute;right:-90px;bottom:-90px;width:300px;height:300px;border-radius:50%;border:1px solid rgba(255,255,255,.16);box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03)}
+.wz-side h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,4vw,58px);line-height:1}
+.wz-side h2 em{color:#e6c9a1}
+.wz-side p{opacity:.72;font-size:15px;margin-top:14px;max-width:300px}
+.wz-steps{list-style:none;display:grid;gap:16px;position:relative;z-index:1}
+.wz-steps li{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.45;transition:.5s}
+.wz-steps li b{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:400;border:1px solid rgba(255,255,255,.4);transition:.5s;font-size:12px}
+.wz-steps li.on{opacity:1}.wz-steps li.on b{background:var(--bg);color:var(--ink)}
+.wz-steps li.done{opacity:.85}.wz-steps li.done b{background:#e6c9a1;color:var(--ink);border-color:#e6c9a1}
+.wz-main{position:relative;padding:44px 44px 36px;min-height:520px;display:flex;flex-direction:column}
+.wz-prog{height:3px;border-radius:3px;background:rgba(59,48,43,.1);margin-bottom:30px;overflow:hidden}
+.wz-prog i{display:block;height:100%;width:var(--w,33%);background:linear-gradient(90deg,var(--gold),var(--accent2));transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.pane{display:none;flex:1;flex-direction:column;animation:paneIn .6s cubic-bezier(.2,.8,.2,1)}
+.pane.on{display:flex}
+@keyframes paneIn{from{opacity:0;transform:translateX(26px)}}
+.pane h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3vw,42px);line-height:1.05;margin-bottom:6px}
+.pane .sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opt{position:relative;text-align:left;padding:18px 18px 18px 54px;border-radius:20px;border:1px solid var(--line);background:#fff6;transition:.35s cubic-bezier(.2,.8,.2,1);font-size:15px}
+.opt small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+.opt::before{content:"";position:absolute;left:18px;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:50%;border:1.5px solid rgba(59,48,43,.3);transition:.35s}
+.opt::after{content:"✓";position:absolute;left:18px;top:50%;width:22px;height:22px;margin-top:-11px;display:grid;place-items:center;color:var(--bg);font-size:12px;transform:scale(0);transition:transform .4s cubic-bezier(.3,1.6,.4,1)}
+.opt:hover{transform:translateY(-3px);border-color:rgba(59,48,43,.4)}
+.opt.on{background:#fff;border-color:var(--ink);box-shadow:0 14px 26px -16px rgba(59,48,43,.5)}
+.opt.on::before{background:var(--ink);border-color:var(--ink)}.opt.on::after{transform:scale(1)}
+.row3{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stepper{display:flex;align-items:center;gap:14px;margin-top:6px}
+.stepper button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);font-size:20px;background:#fff8;transition:.3s}
+.stepper button:hover{background:var(--ink);color:var(--bg)}
+.stepper b{font-family:var(--serif);font-weight:400;font-size:40px;min-width:50px;text-align:center}
+.wz-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:28px}
+.wz-nav .back{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:12px 4px}
+.wz-nav .back[hidden]{display:block;visibility:hidden}
+.err{color:#b5503f;font-size:13px;min-height:1.4em;margin-top:10px}
+.done-pane{align-items:center;justify-content:center;text-align:center;gap:10px;position:relative}
+.done-pane .ok{width:84px;height:84px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:36px;margin-bottom:14px;animation:pop .8s cubic-bezier(.3,1.6,.4,1)}
+@keyframes pop{from{transform:scale(0) rotate(-90deg)}}
+#wzSparks{position:absolute;left:50%;top:30%}
+/* visit */
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:stretch}
+.map{position:relative;min-height:460px;border-radius:32px;overflow:hidden;background:#eef0e4;border:1px solid var(--line)}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:54%;top:46%;width:0;height:0}
+.pin::before,.pin::after{content:"";position:absolute;left:-30px;top:-30px;width:60px;height:60px;border-radius:50%;background:rgba(162,124,111,.35);animation:rip2 2.6s ease-out infinite}
+.pin::after{animation-delay:1.3s}
+@keyframes rip2{from{transform:scale(.2);opacity:1}to{transform:scale(2.2);opacity:0}}
+.pin b{position:absolute;left:-17px;top:-52px;width:34px;height:34px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--ink);box-shadow:0 12px 20px -6px rgba(59,48,43,.6)}
+.pin b::after{content:"";position:absolute;inset:11px;border-radius:50%;background:var(--bg)}
+.map-card{position:absolute;left:18px;bottom:18px;right:18px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 20px;border-radius:22px;background:rgba(255,255,255,.82);backdrop-filter:blur(12px)}
+.map-card b{font-family:var(--serif);font-weight:500;font-size:24px;display:block}.map-card small{color:var(--muted);font-size:13px}
+.hours{padding:36px 34px;border-radius:32px;background:var(--bg);border:1px solid var(--line)}
+.hours h3{font-family:var(--serif);font-weight:400;font-size:38px;margin:10px 0 18px}
+.hours ul{list-style:none}
+.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--muted);transition:.3s}
+.hours li.today{color:var(--ink);padding-left:12px;border-left:3px solid var(--gold);background:linear-gradient(90deg,rgba(181,154,99,.12),transparent)}
+.hours .note{margin-top:20px;font-size:13px;color:var(--muted)}
+.open-now{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.open-now i{width:8px;height:8px;border-radius:50%;background:#7fae7a;animation:ping 2s infinite}
+.open-now.closed i{background:#c58d85;animation:none}
+/* faq */
+.faq{max-width:820px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-family:var(--serif);font-size:clamp(24px,2.6vw,32px);line-height:1.15}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-family:var(--sans);font-size:20px;transition:.4s}
+.faq details[open] summary::after{transform:rotate(135deg);background:var(--ink);color:var(--bg)}
+.faq p{color:var(--muted);max-width:640px;padding:0 0 22px;animation:paneIn .5s}
+@media(max-width:900px){
+  .ct{grid-template-columns:1fr;padding:104px 6vw 50px;min-height:0;gap:36px}
+  .ct h1{font-size:clamp(52px,16vw,84px)}
+  .chan{grid-template-columns:1fr}
+  .ct-art{height:56vh;order:-1;margin-top:0}.gchip.a{left:-2%}.gchip.b{right:-2%}
+  .wz-card{grid-template-columns:1fr;border-radius:26px}
+  .wz-side{padding:28px 24px;gap:20px}.wz-steps{grid-auto-flow:column;gap:8px}.wz-steps li{font-size:0;gap:0}.wz-steps li b{font-size:12px}.wz-side p{display:none}
+  .wz-main{padding:26px 20px 22px;min-height:0}
+  .opts,.row3{grid-template-columns:1fr}
+  .visit{grid-template-columns:1fr}.map{min-height:360px}
+  .hours{padding:26px 22px}
+}
+@media(prefers-reduced-motion:reduce){.ct-photo img,.ring,.gchip,.pin::before,.pin::after,.navcta::after{animation:none}}
+</style>
+</head>
+<body class="t-contact" data-page="contact">
+<div id="curtain"></div>
+<main id="top">
+<section class="ct">
+  <div>
+    <span class="eyebrow">Contact · Aarohi</span>
+    <h1>Let's talk,<br><em>softly.</em></h1>
+    <p class="lead">Tell us your date, your dream look, or simply say hello. A real artist replies within a day — usually sooner, usually with chai.</p>
+    <div class="chan">
+      <a href="tel:+910000000000" style="--c:#f1d6cf"><i>☏</i><span><small>Call us</small><b>+91 00000 00000</b></span></a>
+      <a href="https://wa.me/910000000000" style="--c:#d6e2cf"><i>✆</i><span><small>WhatsApp</small><b>Chat with an artist</b></span></a>
+      <a href="mailto:hello@aarohi.example" style="--c:#efe2c4"><i>✉</i><span><small>Email</small><b>hello@aarohi.example</b></span></a>
+      <a href="#visit" style="--c:#e1d8ec"><i>◎</i><span><small>Instagram</small><b>@aarohi.bridal</b></span></a>
+    </div>
+  </div>
+  <div class="ct-art">
+    <div class="ct-photo"><img src="img/bride-veil.jpg" alt="Aarohi bride"></div><div class="ring"></div>
+    <div class="gchip a"><i></i>Replies within a day</div>
+    <div class="gchip b"><i></i>1,200+ brides styled</div>
+    <div class="gchip c"><i></i>Free 20-min consult</div>
+  </div>
+</section>
+
+<div class="strip"><div data-list="mq"></div></div>
+
+<section class="pad wz" id="book">
+  <div class="wrap">
+    <div class="wz-card rv">
+      <aside class="wz-side">
+        <div><h2>Reserve your <em>date.</em></h2><p>Three quick steps. No payment, no pressure — we'll confirm by call or WhatsApp.</p></div>
+        <ol class="wz-steps" id="wzSteps"><li class="on"><b>1</b>Services</li><li><b>2</b>Your day</li><li><b>3</b>About you</li></ol>
+      </aside>
+      <div class="wz-main">
+        <div class="wz-prog"><i id="wzProg"></i></div>
+        <div class="pane on" data-p="0">
+          <h3>What would you love?</h3><p class="sub">Pick as many as you like.</p>
+          <div class="opts" id="wzOpts"></div><div class="err" id="err0"></div>
+        </div>
+        <div class="pane" data-p="1">
+          <h3>Tell us about the day.</h3><p class="sub">Approximate is perfectly fine.</p>
+          <div class="row3"><div class="fld"><label for="dt">Wedding / event date</label><input id="dt" type="date"></div>
+            <div class="fld"><label>People to style</label><div class="stepper"><button type="button" id="gm" aria-label="Fewer">−</button><b id="gc">1</b><button type="button" id="gp" aria-label="More">+</button></div></div></div>
+          <div class="fld" style="margin-top:16px"><label for="ven">Venue / city (optional)</label><input id="ven" placeholder="Jaipur, a palace garden…"></div>
+          <div class="fld"><label>Do you want a trial first?</label><div class="opts" id="trialOpts" style="grid-template-columns:1fr 1fr"></div></div><div class="err" id="err1"></div>
+        </div>
+        <div class="pane" data-p="2">
+          <h3>And you are…?</h3><p class="sub">So we know who to reply to.</p>
+          <div class="row3"><div class="fld"><label for="n">Name</label><input id="n" placeholder="Priya Sharma" autocomplete="name"></div><div class="fld"><label for="ph">Phone / WhatsApp</label><input id="ph" type="tel" placeholder="+91 ·····" autocomplete="tel"></div></div>
+          <div class="fld" style="margin-top:16px"><label for="em">Email (optional)</label><input id="em" type="email" placeholder="you@email.com" autocomplete="email"></div>
+          <div class="fld"><label for="ms">Your vibe</label><textarea id="ms" rows="3" placeholder="Outfit colour, looks you love, anything we should know…"></textarea></div><div class="err" id="err2"></div>
+        </div>
+        <div class="pane done-pane" data-p="3"><div id="wzSparks"></div><div class="ok">✓</div><h3 id="doneT">Thank you.</h3><p class="sub" id="doneP" style="max-width:380px"></p><a href="index.html" class="btn line" style="margin-top:16px">Back to home</a></div>
+        <div class="wz-nav" id="wzNav"><button class="back" id="wzBack" type="button" hidden>← Back</button><button class="btn gold" id="wzNext" type="button">Continue →</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="visit">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow">Visit the studio</span><h2 data-split>Come as you are, <em>leave glowing.</em></h2><p>Our door is open every day. Bridal appointments are by booking so your artist is fully yours.</p></div>
+    <div class="visit">
+      <div class="map rv">
+        <svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="460" fill="#eef0e4"/>
+          <path d="M-20 330C120 300 200 360 330 320S520 250 640 290L640 340C520 300 380 380 330 370S120 350 -20 390Z" fill="#d5e2e6"/>
+          <g fill="#dfe6d3"><rect x="40" y="40" width="150" height="110" rx="26"/><rect x="420" y="60" width="140" height="90" rx="30"/><rect x="90" y="230" width="110" height="60" rx="24"/></g>
+          <g stroke="#fff" stroke-linecap="round" fill="none"><path d="M-10 200H620" stroke-width="16"/><path d="M300 -10V470" stroke-width="16"/><path d="M-10 90L620 140" stroke-width="9"/><path d="M180 -10L220 470M460 -10L420 470" stroke-width="9"/><path d="M300 200L520 400" stroke-width="9"/></g>
+          <g stroke="#e2d9cb" stroke-width="2" fill="none" stroke-dasharray="3 9"><path d="M-10 200H620M300 -10V470"/></g>
+          <g fill="#c9d3bd"><circle cx="110" cy="95" r="9"/><circle cx="150" cy="75" r="7"/><circle cx="490" cy="105" r="9"/></g>
+          <g font-family="Outfit" font-size="11" letter-spacing="3" fill="#8a8277"><text x="40" y="194">ROSE LANE</text><text x="310" y="30" transform="rotate(90 310 30)">GARDEN ROAD</text></g></svg>
+        <div class="pin"><b></b></div>
+        <div class="map-card"><div><b>Aarohi Studio</b><small>12, Rose Lane, Your City</small></div><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Aarohi+Salon" target="_blank" rel="noopener">Get directions ↗</a></div>
+      </div>
+      <div class="hours rv" style="--d:.12s"><span class="open-now" id="openNow"><i></i><span>Open today</span></span><h3>Studio hours</h3>
+        <ul id="hrs"></ul><p class="note">Bridal appointments start as early as 4am on wedding mornings — just ask.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv" style="text-align:center;margin-inline:auto"><span class="eyebrow">Good to know</span><h2 data-split>Questions, <em>answered.</em></h2></div>
+    <div class="faq rv" id="faq"></div>
+  </div>
+</section>
+</main>
+<script src="js/avatars.js"></script>
+<script src="js/site.js"></script>
+<script>
+renderLists({mq:['Bridal Makeup','Hair &amp; Dupatta Draping','Bridal Nails','Free Consult','Trial Looks','Wedding-morning Artists']});
+/* hours */
+const H=[['Monday','10am – 8pm'],['Tuesday','10am – 8pm'],['Wednesday','10am – 8pm'],['Thursday','10am – 8pm'],['Friday','10am – 8pm'],['Saturday','9am – 9pm'],['Sunday','10am – 6pm']];
+const td=(new Date().getDay()+6)%7;
+$('#hrs').innerHTML=H.map((h,i)=>`<li class="${i===td?'today':''}"><span>${h[0]}</span><span>${h[1]}</span></li>`).join('');
+(function(){const n=new Date(),m=n.getHours()*60+n.getMinutes(),[o,c]=td===5?[540,1260]:td===6?[600,1080]:[600,1200],el=$('#openNow');
+  if(m>=o&&m<c)el.lastElementChild.textContent='Open now';else{el.classList.add('closed');el.lastElementChild.textContent='Closed now · opens '+(td===5?'9am':'10am')}})();
+/* faq */
+const FQ=[['Do you travel to the venue?','Yes. For bridal bookings our artists come to your home, hotel or venue — travel is quoted at your consult.'],['How early should I book?','Peak wedding dates fill 3–4 months ahead. Reach out as soon as your date is fixed; trials can be scheduled closer.'],['What does a trial include?','A full look test on your face, hair trial, shade matching against your outfit and a skin-prep plan. Trial fees adjust against your bridal package.'],['Do you use airbrush and HD products?','Both. We choose with you after the consult based on skin, climate and how long the day runs.'],['Can family members book too?','Of course — add them to “people to style” and we will send a combined quote.']];
+$('#faq').innerHTML=FQ.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+$$('#faq details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)$$('#faq details').forEach(o=>{if(o!==d)o.open=false})}));
+/* wizard */
+const SV=[['Bridal makeup','HD or airbrush'],['Bridal hair','Updos, braids, flowers'],['Bridal nails','Gel &amp; nail art'],['Full bridal package','Makeup + hair + nails'],['Family &amp; party','Mother, sisters, guests'],['Not sure yet','Help me decide']];
+const mkOpts=(box,list,multi,key)=>{box.innerHTML=list.map((s,i)=>`<button type="button" class="opt" data-i="${i}">${s[0]}${s[1]?`<small>${s[1]}</small>`:''}</button>`).join('');
+  box.onclick=e=>{const b=e.target.closest('.opt');if(!b)return;if(multi)b.classList.toggle('on');else{$$('.opt',box).forEach(x=>x.classList.remove('on'));b.classList.add('on')}}};
+mkOpts($('#wzOpts'),SV,true);mkOpts($('#trialOpts'),[['Yes, book a trial',''],['Not yet','']],false);
+let step=0,guests=1;const panes=$$('.pane'),stepsLi=$$('#wzSteps li');
+$('#gm').onclick=()=>{guests=Math.max(1,guests-1);$('#gc').textContent=guests};$('#gp').onclick=()=>{guests=Math.min(12,guests+1);$('#gc').textContent=guests};
+const dt=$('#dt');dt.min=new Date().toISOString().slice(0,10);
+function show(i){step=i;panes.forEach((p,j)=>p.classList.toggle('on',j===i));stepsLi.forEach((l,j)=>{l.classList.toggle('on',j===i);l.classList.toggle('done',j<i)});
+  $('#wzProg').style.setProperty('--w',Math.min(100,(i+1)/3*100)+'%');$('#wzBack').hidden=i===0||i===3;$('#wzNav').style.display=i===3?'none':'flex';
+  $('#wzNext').textContent=i===2?'Send my request ✦':'Continue →'}
+function check(i){let m='';
+  if(i===0&&!$$('#wzOpts .on').length)m='Pick at least one service to continue.';
+  if(i===1&&!dt.value)m='Please choose an approximate date.';
+  if(i===2){if(!$('#n').value.trim())m='Please add your name.';else if($('#ph').value.replace(/\D/g,'').length<7)m='Please add a valid phone number.'}
+  $('#err'+i).textContent=m;return!m}
+$('#wzNext').onclick=()=>{if(!check(step))return;if(step<2)show(step+1);else{
+  const nm=$('#n').value.trim().split(' ')[0];$('#doneT').textContent=`Thank you, ${nm}.`;
+  $('#doneP').textContent=`We've noted ${$$('#wzOpts .on').length} service${$$('#wzOpts .on').length>1?'s':''} for ${new Date(dt.value).toLocaleDateString(undefined,{day:'numeric',month:'long',year:'numeric'})}. An artist will reach out within a day. (Demo form: connect it to your inbox or WhatsApp to go live.)`;
+  show(3);sparks($('#wzSparks'),34);$('.wz-card').scrollIntoView({behavior:'smooth',block:'center'})}};
+$('#wzBack').onclick=()=>show(step-1);
+show(0);
+initCommon();
+</script>
+</body>
+</html>
